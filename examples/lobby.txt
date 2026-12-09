@@ -1,0 +1,13 @@
+# One player per line: "name, rank" or "name, custom <1-100>".
+# Iron to Diamond need a division (IV-I or 4-1); LP is optional.
+# A saved or preset name on its own reuses its score.
+Aatrox#EUW, Master 210
+Braum#EUW, Diamond III 40
+Caitlyn#EUW, Emerald I 75
+Diana#EUW, Emerald IV 12
+Ezreal#EUW, plat2 58lp
+Fiora#EUW, Gold I 90
+Garen#EUW, Gold III
+Heimerdinger#EUW, Silver II 33
+Irelia#EUW, custom 22.5
+Player A

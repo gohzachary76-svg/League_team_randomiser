@@ -1,0 +1,16 @@
+[project]
+name = "team-balancer"
+version = "1.0.0"
+description = "Split a League of Legends lobby into two balanced teams"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+team-balancer = "team_balancer.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["team_balancer"]
